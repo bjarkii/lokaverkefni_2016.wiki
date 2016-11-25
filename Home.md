@@ -1,6 +1,3 @@
-# Yfirlit yfir verkefni
-
-***
 ## Eiginleikar
 * Uploada lagi yfir á server með dropzone.js
 * Login / Register kerfi
@@ -9,8 +6,9 @@
 * Profile fyrir hvern og einn notanda
 * Bootstrap
 
-
-## Changelog
-* Setti upp Laravel
-* Bjó til login / register
-* 
+## Notar
+* Laravel
+* Innbygðan PHP server
+* Dropzone
+* Jquery
+* SoundManager 2
