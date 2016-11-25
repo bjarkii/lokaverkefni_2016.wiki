@@ -3,7 +3,7 @@
 * Login / Register kerfi
 * Innbyggður auth middleware
 * Birta lögin á heimasíðu
-* Profile fyrir hvern og einn notanda
+* Feed fyrir lögin
 * Bootstrap
 
 ## Notar
