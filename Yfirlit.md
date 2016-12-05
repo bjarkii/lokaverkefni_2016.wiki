@@ -1,14 +1,17 @@
 ## Eiginleikar
-* Uploada lagi yfir á server með dropzone.js
+* Uploada lagi yfir á server
 * Login / Register kerfi
 * Innbyggður auth middleware
 * Birta lögin á heimasíðu
 * Feed fyrir lögin
-* Bootstrap
+
 
 ## Notar
 * Laravel
 * Innbygðan PHP server
-* Dropzone
+* Dropzone.js
 * Jquery
 * SoundManager 2
+* Bootstrap
+* SQL
+* PDO
