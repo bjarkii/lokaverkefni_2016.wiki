@@ -1,3 +1,8 @@
+## Um verkefni
+Þetta var í fyrst skipti sem ég notaði öll þess framework og libraries (Slim og Laravel). Mér langaði að auka þekkingu á API notkun og þá sérstaklega virknina á milli server og client. 
+
+Einnig fór nokkuð mikill tími að setja allt upp utan skóla. En ég notaði Team Viewer til þess að vinna í verkefninu í skólanum. Allt er local based.
+
 ## Eiginleikar
 * Uploada lagi yfir á server
 * Login / Register kerfi
